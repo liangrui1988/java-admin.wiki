@@ -1,0 +1,3 @@
+Welcome to the gradleInitProDemo wiki!
+
+ruiliang,哈哈，文档，有时间在整理了......
